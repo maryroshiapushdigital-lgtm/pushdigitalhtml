@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Push Digital - Flexible Electronics Manufacturing</title>
+  <meta name="description" content="Enabling the Future of Electronics with flexible, functional, and scalable solutions" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Custom Cursor ──────────────────────────────────────── -->
+  <div id="cursor-outer" class="cursor-outer" aria-hidden="true">
+    <div class="cursor-outer-ring"></div>
+  </div>
+  <div id="cursor-inner" class="cursor-inner" aria-hidden="true"></div>
+
+  <!-- ── Root ──────────────────────────────────────────────── -->
+  <main class="main-container">
+
+    <!-- ═══ NAVBAR ══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar-container">
+
+        <!-- Logo -->
+        <div class="navbar-logo" onclick="scrollToSection('home')" style="cursor:pointer;">
+          <img src="../public/logo-img.png" alt="Push Digital" class="logo-img" />
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="navbar-menu">
+          <a class="navbar-link" href="#home"           onclick="handleNavClick(event,'home')">Home<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#about"          onclick="handleNavClick(event,'about')">About<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#capabilities"   onclick="handleNavClick(event,'capabilities')">Capabilities<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#infrastructure" onclick="handleNavClick(event,'infrastructure')">Infrastructure<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#process"        onclick="handleNavClick(event,'process')">Process<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#applications"   onclick="handleNavClick(event,'applications')">Applications<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#benefits"       onclick="handleNavClick(event,'benefits')">Benefits<span class="navbar-underline"></span></a>
+          <a class="navbar-link" href="#contact"        onclick="handleNavClick(event,'contact')">Contact<span class="navbar-underline"></span></a>
+        </div>
+
+        <!-- Right -->
+        <div class="navbar-right">
+          <button class="navbar-cta" onclick="handleNavClick(event,'contact')">Book a Consultation</button>
+          <button class="hamburger" id="hamburger-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+            <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:block;">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ─── Mobile Menu ──────────────────────────────────── -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a class="mobile-menu-item" href="#home"           onclick="handleNavClick(event,'home')">Home</a>
+      <a class="mobile-menu-item" href="#about"          onclick="handleNavClick(event,'about')">About</a>
+      <a class="mobile-menu-item" href="#capabilities"   onclick="handleNavClick(event,'capabilities')">Capabilities</a>
+      <a class="mobile-menu-item" href="#infrastructure" onclick="handleNavClick(event,'infrastructure')">Infrastructure</a>
+      <a class="mobile-menu-item" href="#process"        onclick="handleNavClick(event,'process')">Process</a>
+      <a class="mobile-menu-item" href="#applications"   onclick="handleNavClick(event,'applications')">Applications</a>
+      <a class="mobile-menu-item" href="#benefits"       onclick="handleNavClick(event,'benefits')">Benefits</a>
+      <a class="mobile-menu-item" href="#contact"        onclick="handleNavClick(event,'contact')">Contact</a>
+      <button class="mobile-cta" onclick="handleNavClick(event,'contact')">Book a Consultation</button>
+    </div>
+
+
+    <!-- ═══ HERO SECTION ════════════════════════════════════ -->
+    <section class="hero-section" id="home">
+      <div class="hero-background">
+        <div class="cursor-light" id="hero-light"></div>
+        <video autoplay loop muted playsinline class="background-video">
+          <source src="../public/headervideo.mp4" type="video/mp4" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-grid">
+          <!-- Left Content -->
+          <div class="hero-left animate-fade-up">
+            <h1 class="hero-heading">
+              <span class="heading-white">Enabling the Future of&nbsp;</span>
+              <span class="white-text">Electronics </span>
+              <span class="heading-cyan"> - Flexible,</span><br />
+              <span class="heading-cyan">Functional, Scalable</span>
+            </h1>
+
+            <p class="hero-paragraph">
+              From concept to small-scale manufacturing, we empower innovation with advanced flexible electronics production and rapid prototyping capabilities.
+            </p>
+
+            <!-- Feature Tags -->
+            <div class="features-row">
+              <div class="feature-tag">
+                <span class="feature-icon"><img src="../public/print.png" alt="icon" width="20" height="20" /></span>
+                <span class="feature-label">Printed Electronics</span>
+              </div>
+              <div class="feature-tag">
+                <span class="feature-icon"><img src="../public/flex.png" alt="icon" width="20" height="20" /></span>
+                <span class="feature-label">Flexible Substrates</span>
+              </div>
+              <div class="feature-tag">
+                <span class="feature-icon"><img src="../public/rapid.png" alt="icon" width="20" height="20" /></span>
+                <span class="feature-label">Rapid Prototyping</span>
+              </div>
+              <div class="feature-tag">
+                <span class="feature-icon"><img src="../public/batch.png" alt="icon" width="20" height="20" /></span>
+                <span class="feature-label">Batch Production</span>
+              </div>
+            </div>
+
+            <div class="buttons-group">
+              <button class="btn btn-primary">Start Your Project</button>
+              <button class="btn btn-secondary">Explore Technology</button>
+            </div>
+          </div>
+
+          <!-- Right Visual -->
+          <div class="hero-right"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ ABOUT SECTION ════════════════════════════════════ -->
+    <section class="about-section reveal" id="about">
+      <div class="about-media">
+        <video autoplay loop muted playsinline class="about-video">
+          <source src="../public/video2.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <h2 class="about">About the <span class="fac">Facility</span></h2>
+
+      <p class="para">
+        This facility is dedicated to advancing functional and flexible
+        electronics by providing an integrated ecosystem for design,
+        prototyping, testing, and small-scale production.
+      </p>
+      <p class="para">
+        As industries shift toward lightweight, adaptable, and cost-efficient
+        solutions, we bridge the gap between innovation and manufacturability—
+        enabling faster development cycles and real-world application readiness.
+      </p>
+    </section>
+
+
+    <!-- ═══ WHAT WE DO SECTION ══════════════════════════════ -->
+    <section class="whatwedo-section reveal" id="capabilities">
+      <div class="whatwedo-noise" aria-hidden="true"></div>
+
+      <div class="whatwedo-header">
+        <h2 class="whatwedo-heading">What We <span class="whatwedo-highlight">Do</span></h2>
+      </div>
+
+      <div class="whatwedo-container">
+        <div class="whatwedo-grid">
+
+          <div class="whatwedo-card">
+            <div class="whatwedo-card-inner">
+              <div class="whatwedo-icon-wrap">
+                <img src="../public/printed.png" alt="Printed Electronics" class="whatwedo-icon" />
+              </div>
+              <h3 class="whatwedo-card-title">Printed Electronics</h3>
+              <p class="whatwedo-card-desc">Specialized Surface Mount Device integration adapted for flexible materials.</p>
+              <div class="whatwedo-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="whatwedo-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="whatwedo-card">
+            <div class="whatwedo-card-inner">
+              <div class="whatwedo-icon-wrap">
+                <img src="../public/smd.png" alt="SMD Assembly" class="whatwedo-icon" />
+              </div>
+              <h3 class="whatwedo-card-title">SMD Assembly</h3>
+              <p class="whatwedo-card-desc">We push the edges of what's possible. Our research arm experiments relentlessly so your product stays years ahead of the curve.</p>
+              <div class="whatwedo-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="whatwedo-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="whatwedo-card">
+            <div class="whatwedo-card-inner">
+              <div class="whatwedo-icon-wrap">
+                <img src="../public/pro.png" alt="Prototyping & Testing" class="whatwedo-icon" />
+              </div>
+              <h3 class="whatwedo-card-title">Prototyping &amp; Testing</h3>
+              <p class="whatwedo-card-desc">Rapid validation, iteration, and proof-of-concept development.</p>
+              <div class="whatwedo-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="whatwedo-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="whatwedo-card">
+            <div class="whatwedo-card-inner">
+              <div class="whatwedo-icon-wrap">
+                <img src="../public/bat.png" alt="Batch Production" class="whatwedo-icon" />
+              </div>
+              <h3 class="whatwedo-card-title">Batch Production</h3>
+              <p class="whatwedo-card-desc">Low-to-medium volume manufacturing for pilot runs and niche applications.</p>
+              <div class="whatwedo-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="whatwedo-glow" aria-hidden="true"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ ADVANCED INFRASTRUCTURE ═════════════════════════ -->
+    <section class="advance-section reveal" id="infrastructure">
+      <div class="advance-noise" aria-hidden="true"></div>
+
+      <div class="advance-header">
+        <h2 class="advance-heading">Advanced <span class="advance-highlight">Infrastructure</span></h2>
+        <p class="paracolor">We provide advanced solutions tailored for flexible and functional electronics development.</p>
+      </div>
+
+      <div class="advance-container">
+        <div class="advance-grid">
+
+          <div class="advance-card">
+            <div class="advance-card-inner">
+              <div class="advance-icon-wrap">
+                <img src="../public/conduct.png" alt="Conductive Ink" class="advance-icon" />
+              </div>
+              <h3 class="advance-card-title">Conductive Ink Printing Systems</h3>
+              <div class="advance-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="advance-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="advance-card">
+            <div class="advance-card-inner">
+              <div class="advance-icon-wrap">
+                <img src="../public/fel.png" alt="Flexible Substrate" class="advance-icon" />
+              </div>
+              <h3 class="advance-card-title">Flexible Substrate Handling Equipment</h3>
+              <div class="advance-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="advance-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="advance-card">
+            <div class="advance-card-inner">
+              <div class="advance-icon-wrap">
+                <img src="../public/ass.png" alt="SMD Assembly Lines" class="advance-icon" />
+              </div>
+              <h3 class="advance-card-title">SMD Assembly Lines</h3>
+              <div class="advance-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="advance-glow" aria-hidden="true"></div>
+          </div>
+
+          <div class="advance-card">
+            <div class="advance-card-inner">
+              <div class="advance-icon-wrap">
+                <img src="../public/test.png" alt="Testing & Validation Labs" class="advance-icon" />
+              </div>
+              <h3 class="advance-card-title">Testing &amp; Validation Labs</h3>
+              <div class="advance-card-line" aria-hidden="true"></div>
+            </div>
+            <div class="advance-glow" aria-hidden="true"></div>
+          </div>
+
+        </div>
+
+        <video autoplay loop muted playsinline class="research">
+          <source src="../public/research.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+
+    <!-- ═══ TIMELINE SECTION ═════════════════════════════════ -->
+    <section class="timeline reveal" id="process">
+      <h2 class="timeline-heading">From Idea to <span>Market</span></h2>
+      <div class="timeline-line">
+        <div class="timeline-step"><div class="timeline-circle">1</div><p class="timeline-text">Concept Development</p></div>
+        <div class="timeline-step"><div class="timeline-circle">2</div><p class="timeline-text">Design &amp; Simulation</p></div>
+        <div class="timeline-step"><div class="timeline-circle">3</div><p class="timeline-text">Prototype Fabrication</p></div>
+        <div class="timeline-step"><div class="timeline-circle">4</div><p class="timeline-text">Testing &amp; Validation</p></div>
+        <div class="timeline-step"><div class="timeline-circle">5</div><p class="timeline-text">Iteration &amp; Optimization</p></div>
+        <div class="timeline-step"><div class="timeline-circle">6</div><p class="timeline-text">Batch Production</p></div>
+      </div>
+    </section>
+
+
+    <!-- ═══ INDUSTRIES SECTION ═══════════════════════════════ -->
+    <section class="industries reveal" id="applications">
+      <h2 class="industries-heading">Industries We <span>Serve</span></h2>
+      <div class="industries-grid">
+        <div class="industry-card"><img src="../public/wearable.png" alt="" width="40" height="40" /><p class="industry-title">Wearable Technology</p></div>
+        <div class="industry-card"><img src="../public/smart.png"    alt="" width="40" height="40" /><p class="industry-title">Smart Packaging</p></div>
+        <div class="industry-card"><img src="../public/iot.png"      alt="" width="40" height="40" /><p class="industry-title">IoT Devices</p></div>
+        <div class="industry-card"><img src="../public/Advance.png"  alt="" width="40" height="40" /><p class="industry-title">Advanced Sensors</p></div>
+        <div class="industry-card"><img src="../public/health.png"   alt="" width="40" height="40" /><p class="industry-title">Healthcare Devices</p></div>
+        <div class="industry-card"><img src="../public/automotive.png" alt="" width="40" height="40" /><p class="industry-title">Automotive Electronics</p></div>
+      </div>
+    </section>
+
+
+    <!-- ═══ WHY CHOOSE US ════════════════════════════════════ -->
+    <section class="why reveal" id="benefits">
+      <h2 class="why-heading">Why Choose <span>Us</span></h2>
+      <div class="why-row">
+        <div class="why-item"><div class="why-icon"><img src="../public/time.png"     alt="" /></div><p class="why-text">Faster Time-to-Market</p></div>
+        <div class="why-item"><div class="why-icon"><img src="../public/cost.png"     alt="" /></div><p class="why-text">Cost-Efficient Development</p></div>
+        <div class="why-item"><div class="why-icon"><img src="../public/flexible.png" alt="" /></div><p class="why-text">Flexible &amp; Scalable Production</p></div>
+        <div class="why-item"><div class="why-icon"><img src="../public/end.png"      alt="" /></div><p class="why-text">End-to-End Support</p></div>
+        <div class="why-item"><div class="why-icon"><img src="../public/inno.png"     alt="" /></div><p class="why-text">Innovation-Driven Ecosystem</p></div>
+      </div>
+    </section>
+
+
+    <!-- ═══ VIDEO SECTION ════════════════════════════════════ -->
+    <section class="videoo reveal">
+      <video autoplay loop muted playsinline class="video3">
+        <source src="../public/video3.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+
+    <!-- ═══ FAQ SECTION ══════════════════════════════════════ -->
+    <section class="faq reveal">
+      <p class="faq-tag">FAQ</p>
+      <h2 class="faq-heading">Common Questions</h2>
+
+      <div class="faq-container">
+
+        <div class="faq-item" onclick="toggleFAQ(this)">
+          <div class="faq-question">
+            What is Electroluminescent Ink?
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Electroluminescent ink is a light-emitting material used in flexible electronics.</div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFAQ(this)">
+          <div class="faq-question">
+            What's the minimum order?
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">We support low-volume pilot runs suitable for startups and R&amp;D.</div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFAQ(this)">
+          <div class="faq-question">
+            How fast is prototyping?
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">Prototyping typically takes a few days to a couple of weeks.</div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFAQ(this)">
+          <div class="faq-question">
+            What substrates do you support?
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">We support PET, PI, and other flexible substrates.</div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══ CTA SECTION ══════════════════════════════════════ -->
+    <section class="cta-section reveal">
+      <div class="cta-container">
+        <h2 class="cta-heading">Ready to Build the Future of <span>Electronics?</span></h2>
+        <div class="cta-buttons">
+          <button class="cta-primary">Start Your Project</button>
+          <button class="cta-secondary">Contact Our Team</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+
+        <!-- Left -->
+        <div class="footer-left">
+          <img src="../public/logo-img.png" alt="Push Digital" class="footer-logo" />
+          <p class="footer-desc">
+            Electroluminescent printing enabling ultra-thin, flexible, energy-efficient
+            lighting solutions for next-generation electronics, wearables, smart
+            surfaces, and innovative product design.
+          </p>
+        </div>
+
+        <!-- Center - Quick Links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <div class="links-grid">
+            <ul>
+              <li onclick="scrollToSection('home')">Home</li>
+              <li onclick="scrollToSection('about')">About</li>
+              <li onclick="scrollToSection('capabilities')">Capabilities</li>
+              <li onclick="scrollToSection('applications')">Applications</li>
+            </ul>
+            <ul>
+              <li onclick="scrollToSection('infrastructure')">Infrastructure</li>
+              <li onclick="scrollToSection('process')">Process</li>
+              <li onclick="scrollToSection('benefits')">Benefits</li>
+              <li onclick="scrollToSection('contact')">Contact</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right - Contact -->
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <div class="contact-item">
+            <img src="../public/map.png" alt="map" width="12" height="16" />
+            <span>
+              339/97, Lakshmanaswamy Salai,<br />
+              KK Nagar, Chennai - 600 078,<br />
+              Tamil Nadu, India.
+            </span>
+          </div>
+          <div class="contact-item">
+            <img src="../public/phone.png" alt="mobile" width="16" height="13" />
+            <span>
+              <span style="display:block;">Landline: (+91) 44 - 42633329</span>
+              <span style="display:block;">Mobile: (+91) 98402 64453</span>
+            </span>
+          </div>
+          <div class="contact-item">
+            <img src="../public/email.png" alt="email" width="16" height="13" />
+            <span>enquiry@push.digital</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Printing Electronics. All rights reserved.
+      </div>
+    </footer>
+
+  </main><!-- /.main-container -->
+
+
+  <!-- ════════════════════════════════════════════════════════
+       JAVASCRIPT  (replaces React state + framer-motion)
+       ════════════════════════════════════════════════════════ -->
+  <script>
+    /* ── Scroll helpers ─────────────────────────────────── */
+    function scrollToSection(key) {
+      const el = document.getElementById(key);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function handleNavClick(e, key) {
+      e.preventDefault();
+      setMenuOpen(false);
+      setTimeout(() => scrollToSection(key), 300);
+    }
+
+    /* ── Mobile menu ────────────────────────────────────── */
+    let menuOpen = false;
+
+    function setMenuOpen(state) {
+      menuOpen = state;
+      const menu = document.getElementById('mobile-menu');
+      const icon  = document.getElementById('hamburger-icon');
+
+      if (menuOpen) {
+        menu.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        icon.innerHTML = `
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6"  y1="6" x2="18" y2="18"/>`;
+      } else {
+        menu.classList.remove('open');
+        document.body.style.overflow = '';
+        icon.innerHTML = `
+          <line x1="3"  y1="6"  x2="21" y2="6" />
+          <line x1="3"  y1="12" x2="21" y2="12"/>
+          <line x1="3"  y1="18" x2="21" y2="18"/>`;
+      }
+    }
+
+    function toggleMenu() { setMenuOpen(!menuOpen); }
+
+    /* ── Navbar scroll state ────────────────────────────── */
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar');
+      if (window.scrollY > 10) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    });
+
+    /* ── Hero cursor light effect ───────────────────────── */
+    const heroLight = document.getElementById('hero-light');
+    window.addEventListener('mousemove', (e) => {
+      if (heroLight) {
+        heroLight.style.left = e.clientX + 'px';
+        heroLight.style.top  = e.clientY + 'px';
+      }
+    });
+
+    /* ── FAQ accordion ──────────────────────────────────── */
+    function toggleFAQ(item) {
+      const isActive = item.classList.contains('active');
+      // close all
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('active');
+        i.querySelector('.faq-icon').textContent = '+';
+      });
+      if (!isActive) {
+        item.classList.add('active');
+        item.querySelector('.faq-icon').textContent = '-';
+      }
+    }
+
+    /* ── Scroll-reveal (replaces framer-motion whileInView) */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* ── Custom Cursor ──────────────────────────────────── */
+    (function () {
+      const isMobile = () =>
+        window.matchMedia('(pointer: coarse)').matches ||
+        /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+      if (isMobile()) return;
+
+      const outerEl = document.getElementById('cursor-outer');
+      const innerEl = document.getElementById('cursor-inner');
+
+      const mouse = { x: 0, y: 0 };
+      const outer = { x: 0, y: 0 };
+      const LERP  = 0.10;
+      const magnetic = { active: false, tx: 0, ty: 0 };
+      let   cursorState = 'default';
+      let   visible = false;
+
+      function applyState() {
+        outerEl.className = `cursor-outer cursor-outer--${cursorState}${visible ? ' cursor-visible' : ''}`;
+        innerEl.className = `cursor-inner cursor-inner--${cursorState}${visible ? ' cursor-visible' : ''}`;
+      }
+
+      function tick() {
+        const tx = magnetic.active ? magnetic.tx : mouse.x;
+        const ty = magnetic.active ? magnetic.ty : mouse.y;
+        outer.x += (tx - outer.x) * LERP;
+        outer.y += (ty - outer.y) * LERP;
+
+        innerEl.style.transform = `translate(${mouse.x}px, ${mouse.y}px) translate(-50%, -50%)`;
+        outerEl.style.transform = `translate(${outer.x}px, ${outer.y}px) translate(-50%, -50%)`;
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+
+      window.addEventListener('mousemove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+        if (!visible) { visible = true; applyState(); }
+      });
+      window.addEventListener('mousedown',  () => { cursorState = 'click';   applyState(); });
+      window.addEventListener('mouseup',    () => { cursorState = 'default'; applyState(); });
+      document.documentElement.addEventListener('mouseleave', () => { visible = false; applyState(); });
+      document.documentElement.addEventListener('mouseenter', () => { visible = true;  applyState(); });
+
+      const SELECTORS = 'a, button, [data-cursor], input, textarea, select, label, [role="button"], .industry-card, .why-item, .faq-item, .whatwedo-card, .advance-card';
+
+      function attachHover() {
+        document.querySelectorAll(SELECTORS).forEach(el => {
+          if (el._cursorBound) return;
+          el._cursorBound = true;
+          el.addEventListener('mouseenter', (e) => {
+            cursorState = 'hover'; applyState();
+            const rect = el.getBoundingClientRect();
+            const cx = rect.left + rect.width  / 2;
+            const cy = rect.top  + rect.height / 2;
+            const pull = (evt) => {
+              const dx   = evt.clientX - cx;
+              const dy   = evt.clientY - cy;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              const maxD = Math.max(rect.width, rect.height) * 0.6;
+              if (dist < maxD) {
+                const s = (1 - dist / maxD) * 0.35;
+                magnetic.active = true;
+                magnetic.tx = evt.clientX - dx * s;
+                magnetic.ty = evt.clientY - dy * s;
+              }
+            };
+            el.addEventListener('mousemove', pull);
+            el._pull = pull;
+          });
+          el.addEventListener('mouseleave', () => {
+            cursorState = 'default'; magnetic.active = false; applyState();
+            if (el._pull) { el.removeEventListener('mousemove', el._pull); delete el._pull; }
+          });
+        });
+      }
+      attachHover();
+      new MutationObserver(attachHover).observe(document.body, { childList: true, subtree: true });
+    })();
+  </script>
+
+</body>
+</html>
